@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Style Guide — Learned from the Arnie Proposal v1</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; color:#1f2937; background:#f5f6f8; line-height:1.55; }
+  .page { max-width: 820px; margin: 24px auto; background:#fff; padding: 40px 48px; box-shadow:0 1px 6px rgba(0,0,0,.12); }
+  h1 { font-size: 26px; color:#0F2F6E; border-bottom:3px solid #0F2F6E; padding-bottom:8px; margin-bottom:6px; }
+  .sub { color:#6b7280; font-size:14px; margin-bottom:22px; }
+  h2 { font-size:18px; color:#0F2F6E; margin:22px 0 10px; }
+  .lesson { display:flex; gap:12px; margin:10px 0; padding:10px 14px; background:#f8fafc; border-left:4px solid #0F2F6E; border-radius:4px; }
+  .lesson.bad { border-left-color:#b91c1c; background:#fef2f2; }
+  .num { font-weight:bold; color:#0F2F6E; min-width:24px; }
+  .lesson.bad .num { color:#b91c1c; }
+  .tag { font-size:11px; text-transform:uppercase; letter-spacing:.5px; color:#9ca3af; display:block; margin-bottom:2px; }
+  .lesson.bad .tag { color:#b91c1c; }
+  .quote { font-style:italic; color:#6b7280; font-size:13px; }
+  .footer { margin-top:26px; padding-top:12px; border-top:1px solid #e5e7eb; font-size:12px; color:#9ca3af; text-align:center; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Document Style Guide</h1>
+  <div class="sub">Lessons learned from the Arnie Goodman proposal v1 — how NOT to build a client document. Applies to every proposal, letter and client PDF from now on.</div>
+
+  <h2>The mistakes Claude made (never repeat)</h2>
+
+  <div class="lesson bad"><span class="num">1</span><div><span class="tag">Wrong length</span><span class="quote">6 pages of dense tables for a friendly letter between two people.</span> A warm handover is 1&ndash;2 pages. Comprehensive means complete on the points &mdash; not long on pages.</div></div>
+
+  <div class="lesson bad"><span class="num">2</span><div><span class="tag">Wrong reader</span><span class="quote">Three multi-column tables for an 80-year-old reading on his phone.</span> Match the document to the reader: short, simple words, big readable text, no table walls.</div></div>
+
+  <div class="lesson bad"><span class="num">3</span><div><span class="tag">Own ideas added</span><span class="quote">A &ldquo;suggested combination&rdquo; with a 12-month example, &ldquo;keep it simple&rdquo; phone tips, an Ohio-rules line &mdash; none requested.</span> Only what was asked. Never commit Lynn to positions she has not chosen.</div></div>
+
+  <div class="lesson bad"><span class="num">4</span><div><span class="tag">Legal caveats in a client document</span><span class="quote">Ohio public-adjuster licensing written into Next Steps.</span> Never put regulatory or legal warnings inside a client-facing document. Flag privately to Lynn in one line instead.</div></div>
+
+  <div class="lesson bad"><span class="num">5</span><div><span class="tag">The interrogation</span><span class="quote">21 numbered questions with a notes column &mdash; including fee history and yearly income before any deal.</span> Never ask the other side to disclose their numbers before terms are agreed. A few warm questions, offered over a phone call &mdash; not a form to fill out.</div></div>
+
+  <div class="lesson bad"><span class="num">6</span><div><span class="tag">Handing away the negotiation</span><span class="quote">&ldquo;Which option appeals to you, and what number do you have in mind?&rdquo;</span> Never invite the counterparty to name their price first, and never anchor with worked money examples ($50,000 &rarr; $5,000).</div></div>
+
+  <div class="lesson bad"><span class="num">7</span><div><span class="tag">Defensive repetition</span><span class="quote">&ldquo;Not a binding offer&rdquo; printed 7 times.</span> One disclaimer, once. Repetition reads as fear.</div></div>
+
+  <div class="lesson bad"><span class="num">8</span><div><span class="tag">Corporate memo tone</span><span class="quote">&ldquo;Prepared for / Prepared by&rdquo;, section numbers, flowery filler, and things stated as settled that are not (&ldquo;No change in what clients pay&rdquo;).</span> Warm, simple, direct &mdash; like Lynn talks. Never state undecided things as decided.</div></div>
+
+  <h2>How I build every client document from now on</h2>
+
+  <div class="lesson"><span class="num">1</span><div><strong>Match the reader.</strong> Age, tech comfort, device. Short pages, plain words, readable text, minimal tables.</div></div>
+  <div class="lesson"><span class="num">2</span><div><strong>Only what was asked.</strong> No additions, no suggestions, no extras &mdash; deliver exactly the brief.</div></div>
+  <div class="lesson"><span class="num">3</span><div><strong>Legal stays private.</strong> Regulatory flags go to Lynn in one line, never into the document.</div></div>
+  <div class="lesson"><span class="num">4</span><div><strong>Negotiation framing.</strong> Options with room to talk; no anchors; no asking the other side to move first; no demanding disclosures before terms.</div></div>
+  <div class="lesson"><span class="num">5</span><div><strong>Invite a conversation.</strong> A phone call or a visit &mdash; never a form for the reader to complete.</div></div>
+  <div class="lesson"><span class="num">6</span><div><strong>One disclaimer, warm tone, nothing stated as settled that isn't.</strong></div></div>
+
+  <div class="footer">Sally &middot; Glowland workspace &middot; Standing rule saved 2026-12-09 &middot; Source: Claude_Arnie_Goodman_Deal v1 PDF (bad example)</div>
+</div>
+</body>
+</html>
